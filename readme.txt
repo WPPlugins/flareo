@@ -3,7 +3,7 @@ Contributors: 21press, lushkant
 Requires at least: 6.0
 Requires PHP: 8.0
 Tested up to: 6.9
-Stable tag: 0.4.0
+Stable tag: 0.5.0
 Tags: animation, effects, fun, confetti, celebration
 License: GPLv2
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -13,6 +13,8 @@ Add beautiful and interactive effects to your WordPress site — just plug and p
 == Description ==
 
 Flareo is a lightweight WordPress plugin that lets you add stunning visual effects like confetti to your website. Perfect for celebrations, announcements, or adding a touch of fun to user interactions.
+
+https://vimeo.com/1152233817?fl=pl&fe=sh
 
 **Features:**
 
@@ -71,7 +73,10 @@ No. Scripts only load when a flare is actually used on the page.
 
 == Changelog ==
 
-= 0.4.0
+= 0.5.0 =
+* Patch release
+
+= 0.4.0 =
 * Prepare for first release at wp.org
 
 = 0.3.0 =
